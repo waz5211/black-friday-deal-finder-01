@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deal Lantern — Black Friday &amp; Cyber Monday deal finder 2026</title>
+<meta name="description" content="41 real Black Friday and Cyber Monday deals, each checked at its store on 27 November 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">Black Friday · 27 Nov — Cyber Monday · 30 Nov 2026</p>
+    <h1>Deal Lantern</h1>
+    <p class="tagline">Real deals, checked at the store, with an honest verdict on each one. No inflated “was” prices, no guesswork.</p>
+    <dl class="stats">
+      <div><dt>Deals checked</dt><dd id="stat-deals">–</dd></div>
+      <div><dt>Stores</dt><dd id="stat-stores">–</dd></div>
+      <div><dt>New lows</dt><dd id="stat-lows">–</dd></div>
+      <div><dt>Total savings if you bought one of each</dt><dd id="stat-saved">–</dd></div>
+    </dl>
+    <p class="checked-line" id="checked-line"></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="list-view">
+    <div class="controls" role="search">
+      <label class="search-box">
+        <span class="visually-hidden">Search deals</span>
+        <input id="search" type="search" placeholder="Search a product, store or category…" autocomplete="off">
+      </label>
+      <div class="filter-row">
+        <label>Store
+          <select id="store-filter"></select>
+        </label>
+        <label>Discount at least
+          <select id="discount-filter">
+            <option value="0">Any discount</option>
+            <option value="20">20% off or more</option>
+            <option value="30">30% off or more</option>
+            <option value="40">40% off or more</option>
+            <option value="50">50% off or more</option>
+          </select>
+        </label>
+        <label>Sort by
+          <select id="sort">
+            <option value="best">Best deals first</option>
+            <option value="discount">Biggest discount</option>
+            <option value="savings">Most dollars saved</option>
+            <option value="price-low">Lowest price</option>
+            <option value="price-high">Highest price</option>
+          </select>
+        </label>
+      </div>
+      <div class="chips" id="category-chips" aria-label="Filter by category"></div>
+      <p class="result-count" id="result-count"></p>
+    </div>
+
+    <section class="legend" aria-label="What the verdicts mean">
+      <h2>How to read a deal</h2>
+      <ul>
+        <li><span class="signal signal-new-low">New low</span> — the lowest price ever tracked for that product.</li>
+        <li><span class="signal signal-strong">Strong price</span> — a big, genuine cut worth buying now.</li>
+        <li><span class="signal signal-routine">Routine sale</span> — a real discount, but small or seen before; only buy if you need it.</li>
+      </ul>
+    </section>
+
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section id="detail-view" hidden>
+    <div id="detail"></div>
+  </section>
+
+  <footer class="method">
+    <h2>How every price was checked</h2>
+    <p>Each deal on this page was found and checked by the maker on <strong>27 November 2026</strong>: the sale price was read on the named store’s own listing, or in a deals roundup that names the store and the price. Every card names its source and the date it was reported. A store link opens that store’s listing for the exact product — check the price at checkout, because Black Friday prices move through the day and stock runs out.</p>
+    <p>“Usual price” is the product’s list price or the store’s own comparison price, as reported by the same source. Discounts are worked out from the two prices shown, so they always add up. Deals marked <span class="signal signal-routine">Routine sale</span> are included on purpose: a small discount is still a discount, and hiding it would be less honest than labelling it.</p>
+    <p>Deal Lantern is an independent finder. It is not affiliated with Amazon, Best Buy, Walmart, Dell or Samsung, and it copies no store’s branding or text.</p>
+  </footer>
+</main>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
